@@ -1,0 +1,460 @@
+{
+  "kpis": {
+    "total_patients": 54966,
+    "average_age": 51.5,
+    "average_billing": 25594.63,
+    "average_stay": 15.5
+  },
+  "gender": [
+    {
+      "label": "Female",
+      "count": 27470
+    },
+    {
+      "label": "Male",
+      "count": 27496
+    }
+  ],
+  "medical_conditions": [
+    {
+      "label": "Arthritis",
+      "count": 9218
+    },
+    {
+      "label": "Asthma",
+      "count": 9095
+    },
+    {
+      "label": "Cancer",
+      "count": 9140
+    },
+    {
+      "label": "Diabetes",
+      "count": 9216
+    },
+    {
+      "label": "Hypertension",
+      "count": 9151
+    },
+    {
+      "label": "Obesity",
+      "count": 9146
+    }
+  ],
+  "admission_types": [
+    {
+      "label": "Elective",
+      "count": 18473
+    },
+    {
+      "label": "Emergency",
+      "count": 18102
+    },
+    {
+      "label": "Urgent",
+      "count": 18391
+    }
+  ],
+  "test_results": [
+    {
+      "label": "Abnormal",
+      "count": 18437
+    },
+    {
+      "label": "Inconclusive",
+      "count": 18198
+    },
+    {
+      "label": "Normal",
+      "count": 18331
+    }
+  ],
+  "insurance": [
+    {
+      "label": "Aetna",
+      "count": 10822
+    },
+    {
+      "label": "Blue Cross",
+      "count": 10952
+    },
+    {
+      "label": "Cigna",
+      "count": 11139
+    },
+    {
+      "label": "Medicare",
+      "count": 11039
+    },
+    {
+      "label": "UnitedHealthcare",
+      "count": 11014
+    }
+  ],
+  "blood_types": [
+    {
+      "label": "A+",
+      "count": 6896
+    },
+    {
+      "label": "A-",
+      "count": 6898
+    },
+    {
+      "label": "AB+",
+      "count": 6882
+    },
+    {
+      "label": "AB-",
+      "count": 6874
+    },
+    {
+      "label": "B+",
+      "count": 6885
+    },
+    {
+      "label": "B-",
+      "count": 6872
+    },
+    {
+      "label": "O+",
+      "count": 6855
+    },
+    {
+      "label": "O-",
+      "count": 6804
+    }
+  ],
+  "age_groups": [
+    {
+      "label": "13-25",
+      "count": 6486
+    },
+    {
+      "label": "26-40",
+      "count": 11970
+    },
+    {
+      "label": "41-60",
+      "count": 16338
+    },
+    {
+      "label": "61-89",
+      "count": 20172
+    }
+  ],
+  "monthly_admissions": [
+    {
+      "Admission Month": "2019-05",
+      "count": 677
+    },
+    {
+      "Admission Month": "2019-06",
+      "count": 899
+    },
+    {
+      "Admission Month": "2019-07",
+      "count": 951
+    },
+    {
+      "Admission Month": "2019-08",
+      "count": 985
+    },
+    {
+      "Admission Month": "2019-09",
+      "count": 924
+    },
+    {
+      "Admission Month": "2019-10",
+      "count": 993
+    },
+    {
+      "Admission Month": "2019-11",
+      "count": 950
+    },
+    {
+      "Admission Month": "2019-12",
+      "count": 921
+    },
+    {
+      "Admission Month": "2020-01",
+      "count": 942
+    },
+    {
+      "Admission Month": "2020-02",
+      "count": 868
+    },
+    {
+      "Admission Month": "2020-03",
+      "count": 924
+    },
+    {
+      "Admission Month": "2020-04",
+      "count": 911
+    },
+    {
+      "Admission Month": "2020-05",
+      "count": 970
+    },
+    {
+      "Admission Month": "2020-06",
+      "count": 924
+    },
+    {
+      "Admission Month": "2020-07",
+      "count": 1000
+    },
+    {
+      "Admission Month": "2020-08",
+      "count": 1003
+    },
+    {
+      "Admission Month": "2020-09",
+      "count": 899
+    },
+    {
+      "Admission Month": "2020-10",
+      "count": 948
+    },
+    {
+      "Admission Month": "2020-11",
+      "count": 900
+    },
+    {
+      "Admission Month": "2020-12",
+      "count": 883
+    },
+    {
+      "Admission Month": "2021-01",
+      "count": 924
+    },
+    {
+      "Admission Month": "2021-02",
+      "count": 828
+    },
+    {
+      "Admission Month": "2021-03",
+      "count": 953
+    },
+    {
+      "Admission Month": "2021-04",
+      "count": 862
+    },
+    {
+      "Admission Month": "2021-05",
+      "count": 893
+    },
+    {
+      "Admission Month": "2021-06",
+      "count": 915
+    },
+    {
+      "Admission Month": "2021-07",
+      "count": 966
+    },
+    {
+      "Admission Month": "2021-08",
+      "count": 887
+    },
+    {
+      "Admission Month": "2021-09",
+      "count": 860
+    },
+    {
+      "Admission Month": "2021-10",
+      "count": 885
+    },
+    {
+      "Admission Month": "2021-11",
+      "count": 899
+    },
+    {
+      "Admission Month": "2021-12",
+      "count": 944
+    },
+    {
+      "Admission Month": "2022-01",
+      "count": 960
+    },
+    {
+      "Admission Month": "2022-02",
+      "count": 772
+    },
+    {
+      "Admission Month": "2022-03",
+      "count": 931
+    },
+    {
+      "Admission Month": "2022-04",
+      "count": 871
+    },
+    {
+      "Admission Month": "2022-05",
+      "count": 885
+    },
+    {
+      "Admission Month": "2022-06",
+      "count": 959
+    },
+    {
+      "Admission Month": "2022-07",
+      "count": 935
+    },
+    {
+      "Admission Month": "2022-08",
+      "count": 948
+    },
+    {
+      "Admission Month": "2022-09",
+      "count": 912
+    },
+    {
+      "Admission Month": "2022-10",
+      "count": 903
+    },
+    {
+      "Admission Month": "2022-11",
+      "count": 886
+    },
+    {
+      "Admission Month": "2022-12",
+      "count": 953
+    },
+    {
+      "Admission Month": "2023-01",
+      "count": 926
+    },
+    {
+      "Admission Month": "2023-02",
+      "count": 873
+    },
+    {
+      "Admission Month": "2023-03",
+      "count": 912
+    },
+    {
+      "Admission Month": "2023-04",
+      "count": 893
+    },
+    {
+      "Admission Month": "2023-05",
+      "count": 918
+    },
+    {
+      "Admission Month": "2023-06",
+      "count": 953
+    },
+    {
+      "Admission Month": "2023-07",
+      "count": 913
+    },
+    {
+      "Admission Month": "2023-08",
+      "count": 962
+    },
+    {
+      "Admission Month": "2023-09",
+      "count": 913
+    },
+    {
+      "Admission Month": "2023-10",
+      "count": 884
+    },
+    {
+      "Admission Month": "2023-11",
+      "count": 873
+    },
+    {
+      "Admission Month": "2023-12",
+      "count": 916
+    },
+    {
+      "Admission Month": "2024-01",
+      "count": 903
+    },
+    {
+      "Admission Month": "2024-02",
+      "count": 869
+    },
+    {
+      "Admission Month": "2024-03",
+      "count": 902
+    },
+    {
+      "Admission Month": "2024-04",
+      "count": 941
+    },
+    {
+      "Admission Month": "2024-05",
+      "count": 212
+    }
+  ],
+  "top_hospitals": [
+    {
+      "label": "LLC Smith",
+      "count": 44
+    },
+    {
+      "label": "Ltd Smith",
+      "count": 39
+    },
+    {
+      "label": "Johnson PLC",
+      "count": 37
+    },
+    {
+      "label": "Smith Ltd",
+      "count": 37
+    },
+    {
+      "label": "Smith PLC",
+      "count": 36
+    },
+    {
+      "label": "Smith Group",
+      "count": 36
+    },
+    {
+      "label": "Johnson Inc",
+      "count": 34
+    },
+    {
+      "label": "Smith Inc",
+      "count": 33
+    },
+    {
+      "label": "Smith LLC",
+      "count": 32
+    },
+    {
+      "label": "Group Smith",
+      "count": 32
+    }
+  ],
+  "billing_by_condition": [
+    {
+      "label": "Obesity",
+      "value": 25859.215373017258
+    },
+    {
+      "label": "Diabetes",
+      "value": 25714.32634879753
+    },
+    {
+      "label": "Asthma",
+      "value": 25685.385019688976
+    },
+    {
+      "label": "Hypertension",
+      "value": 25559.84486809822
+    },
+    {
+      "label": "Arthritis",
+      "value": 25542.898356129142
+    },
+    {
+      "label": "Cancer",
+      "value": 25205.924207160577
+    }
+  ]
+}

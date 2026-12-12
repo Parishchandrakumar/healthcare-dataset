@@ -1,0 +1,4 @@
+Admission Type,admissions,billable_records,missing_billing_records,mean_billing_amount,median_billing_amount
+Elective,18473,18437,36,25663.34,25706.75
+Urgent,18391,18353,38,25568.44,25595.59
+Emergency,18102,18070,32,25551.13,25465.12

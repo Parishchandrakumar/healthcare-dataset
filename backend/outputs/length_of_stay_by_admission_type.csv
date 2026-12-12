@@ -1,0 +1,4 @@
+Admission Type,admissions,mean_stay_days,median_stay_days,minimum_stay_days,maximum_stay_days
+Elective,18473,15.51,15.0,1,30
+Emergency,18102,15.58,16.0,1,30
+Urgent,18391,15.4,15.0,1,30

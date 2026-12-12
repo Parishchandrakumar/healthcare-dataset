@@ -1,0 +1,1057 @@
+{
+  "kpis": {
+    "total_admissions": 54966,
+    "average_age_years": 51.54,
+    "median_age_years": 52.0,
+    "average_billing_amount": 25594.63,
+    "median_billing_amount": 25593.87,
+    "billing_amount_missing_records": 106,
+    "billing_amount_missing_pct": 0.19,
+    "average_length_of_stay_days": 15.5,
+    "median_length_of_stay_days": 15.0,
+    "abnormal_test_result_records": 18437,
+    "abnormal_test_result_pct": 33.54,
+    "admission_date_missing_records": 0,
+    "admission_date_start": "2019-05-08",
+    "admission_date_end": "2024-05-07",
+    "unique_hospitals": 39876,
+    "unique_doctors": 40341,
+    "unique_insurance_providers": 5
+  },
+  "charts": {
+    "admissions_by_year": [
+      {
+        "Admission Year": 2019,
+        "admissions": 7300
+      },
+      {
+        "Admission Year": 2020,
+        "admissions": 11172
+      },
+      {
+        "Admission Year": 2021,
+        "admissions": 10816
+      },
+      {
+        "Admission Year": 2022,
+        "admissions": 10915
+      },
+      {
+        "Admission Year": 2023,
+        "admissions": 10936
+      },
+      {
+        "Admission Year": 2024,
+        "admissions": 3827
+      }
+    ],
+    "admissions_by_month": [
+      {
+        "Admission Month": "2019-05",
+        "admissions": 677
+      },
+      {
+        "Admission Month": "2019-06",
+        "admissions": 899
+      },
+      {
+        "Admission Month": "2019-07",
+        "admissions": 951
+      },
+      {
+        "Admission Month": "2019-08",
+        "admissions": 985
+      },
+      {
+        "Admission Month": "2019-09",
+        "admissions": 924
+      },
+      {
+        "Admission Month": "2019-10",
+        "admissions": 993
+      },
+      {
+        "Admission Month": "2019-11",
+        "admissions": 950
+      },
+      {
+        "Admission Month": "2019-12",
+        "admissions": 921
+      },
+      {
+        "Admission Month": "2020-01",
+        "admissions": 942
+      },
+      {
+        "Admission Month": "2020-02",
+        "admissions": 868
+      },
+      {
+        "Admission Month": "2020-03",
+        "admissions": 924
+      },
+      {
+        "Admission Month": "2020-04",
+        "admissions": 911
+      },
+      {
+        "Admission Month": "2020-05",
+        "admissions": 970
+      },
+      {
+        "Admission Month": "2020-06",
+        "admissions": 924
+      },
+      {
+        "Admission Month": "2020-07",
+        "admissions": 1000
+      },
+      {
+        "Admission Month": "2020-08",
+        "admissions": 1003
+      },
+      {
+        "Admission Month": "2020-09",
+        "admissions": 899
+      },
+      {
+        "Admission Month": "2020-10",
+        "admissions": 948
+      },
+      {
+        "Admission Month": "2020-11",
+        "admissions": 900
+      },
+      {
+        "Admission Month": "2020-12",
+        "admissions": 883
+      },
+      {
+        "Admission Month": "2021-01",
+        "admissions": 924
+      },
+      {
+        "Admission Month": "2021-02",
+        "admissions": 828
+      },
+      {
+        "Admission Month": "2021-03",
+        "admissions": 953
+      },
+      {
+        "Admission Month": "2021-04",
+        "admissions": 862
+      },
+      {
+        "Admission Month": "2021-05",
+        "admissions": 893
+      },
+      {
+        "Admission Month": "2021-06",
+        "admissions": 915
+      },
+      {
+        "Admission Month": "2021-07",
+        "admissions": 966
+      },
+      {
+        "Admission Month": "2021-08",
+        "admissions": 887
+      },
+      {
+        "Admission Month": "2021-09",
+        "admissions": 860
+      },
+      {
+        "Admission Month": "2021-10",
+        "admissions": 885
+      },
+      {
+        "Admission Month": "2021-11",
+        "admissions": 899
+      },
+      {
+        "Admission Month": "2021-12",
+        "admissions": 944
+      },
+      {
+        "Admission Month": "2022-01",
+        "admissions": 960
+      },
+      {
+        "Admission Month": "2022-02",
+        "admissions": 772
+      },
+      {
+        "Admission Month": "2022-03",
+        "admissions": 931
+      },
+      {
+        "Admission Month": "2022-04",
+        "admissions": 871
+      },
+      {
+        "Admission Month": "2022-05",
+        "admissions": 885
+      },
+      {
+        "Admission Month": "2022-06",
+        "admissions": 959
+      },
+      {
+        "Admission Month": "2022-07",
+        "admissions": 935
+      },
+      {
+        "Admission Month": "2022-08",
+        "admissions": 948
+      },
+      {
+        "Admission Month": "2022-09",
+        "admissions": 912
+      },
+      {
+        "Admission Month": "2022-10",
+        "admissions": 903
+      },
+      {
+        "Admission Month": "2022-11",
+        "admissions": 886
+      },
+      {
+        "Admission Month": "2022-12",
+        "admissions": 953
+      },
+      {
+        "Admission Month": "2023-01",
+        "admissions": 926
+      },
+      {
+        "Admission Month": "2023-02",
+        "admissions": 873
+      },
+      {
+        "Admission Month": "2023-03",
+        "admissions": 912
+      },
+      {
+        "Admission Month": "2023-04",
+        "admissions": 893
+      },
+      {
+        "Admission Month": "2023-05",
+        "admissions": 918
+      },
+      {
+        "Admission Month": "2023-06",
+        "admissions": 953
+      },
+      {
+        "Admission Month": "2023-07",
+        "admissions": 913
+      },
+      {
+        "Admission Month": "2023-08",
+        "admissions": 962
+      },
+      {
+        "Admission Month": "2023-09",
+        "admissions": 913
+      },
+      {
+        "Admission Month": "2023-10",
+        "admissions": 884
+      },
+      {
+        "Admission Month": "2023-11",
+        "admissions": 873
+      },
+      {
+        "Admission Month": "2023-12",
+        "admissions": 916
+      },
+      {
+        "Admission Month": "2024-01",
+        "admissions": 903
+      },
+      {
+        "Admission Month": "2024-02",
+        "admissions": 869
+      },
+      {
+        "Admission Month": "2024-03",
+        "admissions": 902
+      },
+      {
+        "Admission Month": "2024-04",
+        "admissions": 941
+      },
+      {
+        "Admission Month": "2024-05",
+        "admissions": 212
+      }
+    ],
+    "admissions_by_condition": [
+      {
+        "Medical Condition": "Arthritis",
+        "admissions": 9218,
+        "share_pct": 16.77
+      },
+      {
+        "Medical Condition": "Diabetes",
+        "admissions": 9216,
+        "share_pct": 16.77
+      },
+      {
+        "Medical Condition": "Hypertension",
+        "admissions": 9151,
+        "share_pct": 16.65
+      },
+      {
+        "Medical Condition": "Obesity",
+        "admissions": 9146,
+        "share_pct": 16.64
+      },
+      {
+        "Medical Condition": "Cancer",
+        "admissions": 9140,
+        "share_pct": 16.63
+      },
+      {
+        "Medical Condition": "Asthma",
+        "admissions": 9095,
+        "share_pct": 16.55
+      }
+    ],
+    "admissions_by_age_group": [
+      {
+        "label": "61-89",
+        "count": 20172,
+        "share_pct": 36.7
+      },
+      {
+        "label": "41-60",
+        "count": 16338,
+        "share_pct": 29.72
+      },
+      {
+        "label": "26-40",
+        "count": 11970,
+        "share_pct": 21.78
+      },
+      {
+        "label": "13-25",
+        "count": 6486,
+        "share_pct": 11.8
+      }
+    ],
+    "admissions_by_gender": [
+      {
+        "label": "Male",
+        "count": 27496,
+        "share_pct": 50.02
+      },
+      {
+        "label": "Female",
+        "count": 27470,
+        "share_pct": 49.98
+      }
+    ],
+    "admissions_by_test_result": [
+      {
+        "label": "Abnormal",
+        "count": 18437,
+        "share_pct": 33.54
+      },
+      {
+        "label": "Normal",
+        "count": 18331,
+        "share_pct": 33.35
+      },
+      {
+        "label": "Inconclusive",
+        "count": 18198,
+        "share_pct": 33.11
+      }
+    ],
+    "admissions_by_type": [
+      {
+        "label": "Elective",
+        "count": 18473,
+        "share_pct": 33.61
+      },
+      {
+        "label": "Urgent",
+        "count": 18391,
+        "share_pct": 33.46
+      },
+      {
+        "label": "Emergency",
+        "count": 18102,
+        "share_pct": 32.93
+      }
+    ],
+    "billing_by_condition": [
+      {
+        "Medical Condition": "Obesity",
+        "admissions": 9146,
+        "billable_records": 9127,
+        "missing_billing_records": 19,
+        "mean_billing_amount": 25859.22,
+        "median_billing_amount": 26200.51
+      },
+      {
+        "Medical Condition": "Diabetes",
+        "admissions": 9216,
+        "billable_records": 9197,
+        "missing_billing_records": 19,
+        "mean_billing_amount": 25714.33,
+        "median_billing_amount": 25681.01
+      },
+      {
+        "Medical Condition": "Asthma",
+        "admissions": 9095,
+        "billable_records": 9077,
+        "missing_billing_records": 18,
+        "mean_billing_amount": 25685.39,
+        "median_billing_amount": 25684.41
+      },
+      {
+        "Medical Condition": "Hypertension",
+        "admissions": 9151,
+        "billable_records": 9131,
+        "missing_billing_records": 20,
+        "mean_billing_amount": 25559.84,
+        "median_billing_amount": 25337.54
+      },
+      {
+        "Medical Condition": "Arthritis",
+        "admissions": 9218,
+        "billable_records": 9207,
+        "missing_billing_records": 11,
+        "mean_billing_amount": 25542.9,
+        "median_billing_amount": 25628.3
+      },
+      {
+        "Medical Condition": "Cancer",
+        "admissions": 9140,
+        "billable_records": 9121,
+        "missing_billing_records": 19,
+        "mean_billing_amount": 25205.92,
+        "median_billing_amount": 24990.11
+      }
+    ],
+    "billing_by_insurance": [
+      {
+        "Insurance Provider": "Medicare",
+        "admissions": 11039,
+        "billable_records": 11018,
+        "missing_billing_records": 21,
+        "mean_billing_amount": 25678.09,
+        "median_billing_amount": 25683.37
+      },
+      {
+        "Insurance Provider": "Blue Cross",
+        "admissions": 10952,
+        "billable_records": 10937,
+        "missing_billing_records": 15,
+        "mean_billing_amount": 25639.27,
+        "median_billing_amount": 25636.54
+      },
+      {
+        "Insurance Provider": "Aetna",
+        "admissions": 10822,
+        "billable_records": 10795,
+        "missing_billing_records": 27,
+        "mean_billing_amount": 25615.26,
+        "median_billing_amount": 25849.06
+      },
+      {
+        "Insurance Provider": "Cigna",
+        "admissions": 11139,
+        "billable_records": 11115,
+        "missing_billing_records": 24,
+        "mean_billing_amount": 25582.23,
+        "median_billing_amount": 25570.93
+      },
+      {
+        "Insurance Provider": "UnitedHealthcare",
+        "admissions": 11014,
+        "billable_records": 10995,
+        "missing_billing_records": 19,
+        "mean_billing_amount": 25458.89,
+        "median_billing_amount": 25273.26
+      }
+    ],
+    "billing_by_hospital_top10": [
+      {
+        "Hospital": "LLC Smith",
+        "admissions": 44,
+        "billable_records": 44,
+        "missing_billing_records": 0,
+        "mean_billing_amount": 23413.41,
+        "median_billing_amount": 18683.64
+      },
+      {
+        "Hospital": "Ltd Smith",
+        "admissions": 39,
+        "billable_records": 39,
+        "missing_billing_records": 0,
+        "mean_billing_amount": 25727.32,
+        "median_billing_amount": 24722.11
+      },
+      {
+        "Hospital": "Smith Ltd",
+        "admissions": 37,
+        "billable_records": 37,
+        "missing_billing_records": 0,
+        "mean_billing_amount": 26217.19,
+        "median_billing_amount": 25046.64
+      },
+      {
+        "Hospital": "Johnson PLC",
+        "admissions": 37,
+        "billable_records": 37,
+        "missing_billing_records": 0,
+        "mean_billing_amount": 29229.12,
+        "median_billing_amount": 30447.0
+      },
+      {
+        "Hospital": "Smith Group",
+        "admissions": 36,
+        "billable_records": 34,
+        "missing_billing_records": 2,
+        "mean_billing_amount": 23728.47,
+        "median_billing_amount": 23332.46
+      },
+      {
+        "Hospital": "Smith PLC",
+        "admissions": 36,
+        "billable_records": 36,
+        "missing_billing_records": 0,
+        "mean_billing_amount": 28595.12,
+        "median_billing_amount": 29553.37
+      },
+      {
+        "Hospital": "Johnson Inc",
+        "admissions": 34,
+        "billable_records": 32,
+        "missing_billing_records": 2,
+        "mean_billing_amount": 29279.1,
+        "median_billing_amount": 31095.43
+      },
+      {
+        "Hospital": "Smith Inc",
+        "admissions": 33,
+        "billable_records": 33,
+        "missing_billing_records": 0,
+        "mean_billing_amount": 23401.71,
+        "median_billing_amount": 21955.13
+      },
+      {
+        "Hospital": "Group Smith",
+        "admissions": 32,
+        "billable_records": 32,
+        "missing_billing_records": 0,
+        "mean_billing_amount": 28217.99,
+        "median_billing_amount": 26185.0
+      },
+      {
+        "Hospital": "Smith LLC",
+        "admissions": 32,
+        "billable_records": 32,
+        "missing_billing_records": 0,
+        "mean_billing_amount": 22865.11,
+        "median_billing_amount": 23242.11
+      }
+    ],
+    "billing_by_doctor_top10": [
+      {
+        "Doctor": "Michael Smith",
+        "admissions": 27,
+        "billable_records": 27,
+        "missing_billing_records": 0,
+        "mean_billing_amount": 29055.62,
+        "median_billing_amount": 28123.61
+      },
+      {
+        "Doctor": "John Smith",
+        "admissions": 22,
+        "billable_records": 22,
+        "missing_billing_records": 0,
+        "mean_billing_amount": 27732.25,
+        "median_billing_amount": 26836.58
+      },
+      {
+        "Doctor": "Robert Smith",
+        "admissions": 21,
+        "billable_records": 21,
+        "missing_billing_records": 0,
+        "mean_billing_amount": 29007.65,
+        "median_billing_amount": 29592.33
+      },
+      {
+        "Doctor": "Michael Johnson",
+        "admissions": 20,
+        "billable_records": 20,
+        "missing_billing_records": 0,
+        "mean_billing_amount": 23040.95,
+        "median_billing_amount": 18386.46
+      },
+      {
+        "Doctor": "James Smith",
+        "admissions": 20,
+        "billable_records": 19,
+        "missing_billing_records": 1,
+        "mean_billing_amount": 24313.35,
+        "median_billing_amount": 23857.83
+      },
+      {
+        "Doctor": "Robert Johnson",
+        "admissions": 19,
+        "billable_records": 19,
+        "missing_billing_records": 0,
+        "mean_billing_amount": 27589.11,
+        "median_billing_amount": 33828.24
+      },
+      {
+        "Doctor": "David Smith",
+        "admissions": 19,
+        "billable_records": 19,
+        "missing_billing_records": 0,
+        "mean_billing_amount": 24912.93,
+        "median_billing_amount": 22723.55
+      },
+      {
+        "Doctor": "Michael Williams",
+        "admissions": 18,
+        "billable_records": 18,
+        "missing_billing_records": 0,
+        "mean_billing_amount": 17171.73,
+        "median_billing_amount": 16222.06
+      },
+      {
+        "Doctor": "John Johnson",
+        "admissions": 17,
+        "billable_records": 17,
+        "missing_billing_records": 0,
+        "mean_billing_amount": 27457.06,
+        "median_billing_amount": 21830.45
+      },
+      {
+        "Doctor": "Christopher Smith",
+        "admissions": 17,
+        "billable_records": 17,
+        "missing_billing_records": 0,
+        "mean_billing_amount": 19929.48,
+        "median_billing_amount": 16021.23
+      }
+    ],
+    "length_of_stay_by_admission_type": [
+      {
+        "Admission Type": "Elective",
+        "admissions": 18473,
+        "mean_stay_days": 15.51,
+        "median_stay_days": 15.0,
+        "minimum_stay_days": 1,
+        "maximum_stay_days": 30
+      },
+      {
+        "Admission Type": "Emergency",
+        "admissions": 18102,
+        "mean_stay_days": 15.58,
+        "median_stay_days": 16.0,
+        "minimum_stay_days": 1,
+        "maximum_stay_days": 30
+      },
+      {
+        "Admission Type": "Urgent",
+        "admissions": 18391,
+        "mean_stay_days": 15.4,
+        "median_stay_days": 15.0,
+        "minimum_stay_days": 1,
+        "maximum_stay_days": 30
+      }
+    ],
+    "length_of_stay_by_condition": [
+      {
+        "Medical Condition": "Arthritis",
+        "admissions": 9218,
+        "mean_stay_days": 15.5,
+        "median_stay_days": 15.0,
+        "minimum_stay_days": 1,
+        "maximum_stay_days": 30
+      },
+      {
+        "Medical Condition": "Asthma",
+        "admissions": 9095,
+        "mean_stay_days": 15.68,
+        "median_stay_days": 16.0,
+        "minimum_stay_days": 1,
+        "maximum_stay_days": 30
+      },
+      {
+        "Medical Condition": "Cancer",
+        "admissions": 9140,
+        "mean_stay_days": 15.5,
+        "median_stay_days": 15.0,
+        "minimum_stay_days": 1,
+        "maximum_stay_days": 30
+      },
+      {
+        "Medical Condition": "Diabetes",
+        "admissions": 9216,
+        "mean_stay_days": 15.43,
+        "median_stay_days": 15.0,
+        "minimum_stay_days": 1,
+        "maximum_stay_days": 30
+      },
+      {
+        "Medical Condition": "Hypertension",
+        "admissions": 9151,
+        "mean_stay_days": 15.44,
+        "median_stay_days": 15.0,
+        "minimum_stay_days": 1,
+        "maximum_stay_days": 30
+      },
+      {
+        "Medical Condition": "Obesity",
+        "admissions": 9146,
+        "mean_stay_days": 15.45,
+        "median_stay_days": 15.0,
+        "minimum_stay_days": 1,
+        "maximum_stay_days": 30
+      }
+    ],
+    "test_results_by_condition": [
+      {
+        "Medical Condition": "Arthritis",
+        "Test Results": "Abnormal",
+        "admissions": 3156,
+        "condition_share_pct": 34.24
+      },
+      {
+        "Medical Condition": "Arthritis",
+        "Test Results": "Inconclusive",
+        "admissions": 3062,
+        "condition_share_pct": 33.22
+      },
+      {
+        "Medical Condition": "Arthritis",
+        "Test Results": "Normal",
+        "admissions": 3000,
+        "condition_share_pct": 32.55
+      },
+      {
+        "Medical Condition": "Asthma",
+        "Test Results": "Abnormal",
+        "admissions": 2980,
+        "condition_share_pct": 32.77
+      },
+      {
+        "Medical Condition": "Asthma",
+        "Test Results": "Inconclusive",
+        "admissions": 2999,
+        "condition_share_pct": 32.97
+      },
+      {
+        "Medical Condition": "Asthma",
+        "Test Results": "Normal",
+        "admissions": 3116,
+        "condition_share_pct": 34.26
+      },
+      {
+        "Medical Condition": "Cancer",
+        "Test Results": "Abnormal",
+        "admissions": 3089,
+        "condition_share_pct": 33.8
+      },
+      {
+        "Medical Condition": "Cancer",
+        "Test Results": "Inconclusive",
+        "admissions": 3033,
+        "condition_share_pct": 33.18
+      },
+      {
+        "Medical Condition": "Cancer",
+        "Test Results": "Normal",
+        "admissions": 3018,
+        "condition_share_pct": 33.02
+      },
+      {
+        "Medical Condition": "Diabetes",
+        "Test Results": "Abnormal",
+        "admissions": 3131,
+        "condition_share_pct": 33.97
+      },
+      {
+        "Medical Condition": "Diabetes",
+        "Test Results": "Inconclusive",
+        "admissions": 3024,
+        "condition_share_pct": 32.81
+      },
+      {
+        "Medical Condition": "Diabetes",
+        "Test Results": "Normal",
+        "admissions": 3061,
+        "condition_share_pct": 33.21
+      },
+      {
+        "Medical Condition": "Hypertension",
+        "Test Results": "Abnormal",
+        "admissions": 2977,
+        "condition_share_pct": 32.53
+      },
+      {
+        "Medical Condition": "Hypertension",
+        "Test Results": "Inconclusive",
+        "admissions": 3068,
+        "condition_share_pct": 33.53
+      },
+      {
+        "Medical Condition": "Hypertension",
+        "Test Results": "Normal",
+        "admissions": 3106,
+        "condition_share_pct": 33.94
+      },
+      {
+        "Medical Condition": "Obesity",
+        "Test Results": "Abnormal",
+        "admissions": 3104,
+        "condition_share_pct": 33.94
+      },
+      {
+        "Medical Condition": "Obesity",
+        "Test Results": "Inconclusive",
+        "admissions": 3012,
+        "condition_share_pct": 32.93
+      },
+      {
+        "Medical Condition": "Obesity",
+        "Test Results": "Normal",
+        "admissions": 3030,
+        "condition_share_pct": 33.13
+      }
+    ],
+    "age_group_by_condition": [
+      {
+        "Medical Condition": "Arthritis",
+        "Age Group": "13-25",
+        "admissions": 1077,
+        "group_share_pct": 11.68
+      },
+      {
+        "Medical Condition": "Arthritis",
+        "Age Group": "26-40",
+        "admissions": 2032,
+        "group_share_pct": 22.04
+      },
+      {
+        "Medical Condition": "Arthritis",
+        "Age Group": "41-60",
+        "admissions": 2753,
+        "group_share_pct": 29.87
+      },
+      {
+        "Medical Condition": "Arthritis",
+        "Age Group": "61-89",
+        "admissions": 3356,
+        "group_share_pct": 36.41
+      },
+      {
+        "Medical Condition": "Asthma",
+        "Age Group": "13-25",
+        "admissions": 1075,
+        "group_share_pct": 11.82
+      },
+      {
+        "Medical Condition": "Asthma",
+        "Age Group": "26-40",
+        "admissions": 2000,
+        "group_share_pct": 21.99
+      },
+      {
+        "Medical Condition": "Asthma",
+        "Age Group": "41-60",
+        "admissions": 2622,
+        "group_share_pct": 28.83
+      },
+      {
+        "Medical Condition": "Asthma",
+        "Age Group": "61-89",
+        "admissions": 3398,
+        "group_share_pct": 37.36
+      },
+      {
+        "Medical Condition": "Cancer",
+        "Age Group": "13-25",
+        "admissions": 1080,
+        "group_share_pct": 11.82
+      },
+      {
+        "Medical Condition": "Cancer",
+        "Age Group": "26-40",
+        "admissions": 2007,
+        "group_share_pct": 21.96
+      },
+      {
+        "Medical Condition": "Cancer",
+        "Age Group": "41-60",
+        "admissions": 2697,
+        "group_share_pct": 29.51
+      },
+      {
+        "Medical Condition": "Cancer",
+        "Age Group": "61-89",
+        "admissions": 3356,
+        "group_share_pct": 36.72
+      },
+      {
+        "Medical Condition": "Diabetes",
+        "Age Group": "13-25",
+        "admissions": 1078,
+        "group_share_pct": 11.7
+      },
+      {
+        "Medical Condition": "Diabetes",
+        "Age Group": "26-40",
+        "admissions": 1972,
+        "group_share_pct": 21.4
+      },
+      {
+        "Medical Condition": "Diabetes",
+        "Age Group": "41-60",
+        "admissions": 2774,
+        "group_share_pct": 30.1
+      },
+      {
+        "Medical Condition": "Diabetes",
+        "Age Group": "61-89",
+        "admissions": 3392,
+        "group_share_pct": 36.81
+      },
+      {
+        "Medical Condition": "Hypertension",
+        "Age Group": "13-25",
+        "admissions": 1075,
+        "group_share_pct": 11.75
+      },
+      {
+        "Medical Condition": "Hypertension",
+        "Age Group": "26-40",
+        "admissions": 1973,
+        "group_share_pct": 21.56
+      },
+      {
+        "Medical Condition": "Hypertension",
+        "Age Group": "41-60",
+        "admissions": 2715,
+        "group_share_pct": 29.67
+      },
+      {
+        "Medical Condition": "Hypertension",
+        "Age Group": "61-89",
+        "admissions": 3388,
+        "group_share_pct": 37.02
+      },
+      {
+        "Medical Condition": "Obesity",
+        "Age Group": "13-25",
+        "admissions": 1101,
+        "group_share_pct": 12.04
+      },
+      {
+        "Medical Condition": "Obesity",
+        "Age Group": "26-40",
+        "admissions": 1986,
+        "group_share_pct": 21.71
+      },
+      {
+        "Medical Condition": "Obesity",
+        "Age Group": "41-60",
+        "admissions": 2777,
+        "group_share_pct": 30.36
+      },
+      {
+        "Medical Condition": "Obesity",
+        "Age Group": "61-89",
+        "admissions": 3282,
+        "group_share_pct": 35.88
+      }
+    ],
+    "gender_by_condition": [
+      {
+        "Medical Condition": "Arthritis",
+        "Gender": "Female",
+        "admissions": 4642,
+        "group_share_pct": 50.36
+      },
+      {
+        "Medical Condition": "Arthritis",
+        "Gender": "Male",
+        "admissions": 4576,
+        "group_share_pct": 49.64
+      },
+      {
+        "Medical Condition": "Asthma",
+        "Gender": "Female",
+        "admissions": 4511,
+        "group_share_pct": 49.6
+      },
+      {
+        "Medical Condition": "Asthma",
+        "Gender": "Male",
+        "admissions": 4584,
+        "group_share_pct": 50.4
+      },
+      {
+        "Medical Condition": "Cancer",
+        "Gender": "Female",
+        "admissions": 4566,
+        "group_share_pct": 49.96
+      },
+      {
+        "Medical Condition": "Cancer",
+        "Gender": "Male",
+        "admissions": 4574,
+        "group_share_pct": 50.04
+      },
+      {
+        "Medical Condition": "Diabetes",
+        "Gender": "Female",
+        "admissions": 4609,
+        "group_share_pct": 50.01
+      },
+      {
+        "Medical Condition": "Diabetes",
+        "Gender": "Male",
+        "admissions": 4607,
+        "group_share_pct": 49.99
+      },
+      {
+        "Medical Condition": "Hypertension",
+        "Gender": "Female",
+        "admissions": 4569,
+        "group_share_pct": 49.93
+      },
+      {
+        "Medical Condition": "Hypertension",
+        "Gender": "Male",
+        "admissions": 4582,
+        "group_share_pct": 50.07
+      },
+      {
+        "Medical Condition": "Obesity",
+        "Gender": "Female",
+        "admissions": 4573,
+        "group_share_pct": 50.0
+      },
+      {
+        "Medical Condition": "Obesity",
+        "Gender": "Male",
+        "admissions": 4573,
+        "group_share_pct": 50.0
+      }
+    ]
+  }
+}

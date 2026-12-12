@@ -1,0 +1,13 @@
+Medical Condition,Gender,admissions,group_share_pct
+Arthritis,Female,4642,50.36
+Arthritis,Male,4576,49.64
+Asthma,Female,4511,49.6
+Asthma,Male,4584,50.4
+Cancer,Female,4566,49.96
+Cancer,Male,4574,50.04
+Diabetes,Female,4609,50.01
+Diabetes,Male,4607,49.99
+Hypertension,Female,4569,49.93
+Hypertension,Male,4582,50.07
+Obesity,Female,4573,50.0
+Obesity,Male,4573,50.0

@@ -1,0 +1,25 @@
+Medical Condition,Age Group,admissions,group_share_pct
+Arthritis,13-25,1077,11.68
+Arthritis,26-40,2032,22.04
+Arthritis,41-60,2753,29.87
+Arthritis,61-89,3356,36.41
+Asthma,13-25,1075,11.82
+Asthma,26-40,2000,21.99
+Asthma,41-60,2622,28.83
+Asthma,61-89,3398,37.36
+Cancer,13-25,1080,11.82
+Cancer,26-40,2007,21.96
+Cancer,41-60,2697,29.51
+Cancer,61-89,3356,36.72
+Diabetes,13-25,1078,11.7
+Diabetes,26-40,1972,21.4
+Diabetes,41-60,2774,30.1
+Diabetes,61-89,3392,36.81
+Hypertension,13-25,1075,11.75
+Hypertension,26-40,1973,21.56
+Hypertension,41-60,2715,29.67
+Hypertension,61-89,3388,37.02
+Obesity,13-25,1101,12.04
+Obesity,26-40,1986,21.71
+Obesity,41-60,2777,30.36
+Obesity,61-89,3282,35.88

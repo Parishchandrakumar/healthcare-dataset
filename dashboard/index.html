@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Healthcare Data Analysis Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Healthcare Analytics</p>
+      <h1>Patient &amp; Billing Insights</h1>
+    </div>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">Dark mode</button>
+  </header>
+
+  <main>
+    <section id="kpi-grid" class="kpi-grid" aria-label="Key performance indicators"></section>
+
+    <section class="chart-grid">
+      <article class="chart-card chart-wide">
+        <h2>Monthly Admissions</h2>
+        <canvas id="monthly-admissions"></canvas>
+      </article>
+      <article class="chart-card">
+        <h2>Medical Conditions</h2>
+        <canvas id="medical-conditions"></canvas>
+      </article>
+      <article class="chart-card">
+        <h2>Age Groups</h2>
+        <canvas id="age-groups"></canvas>
+      </article>
+      <article class="chart-card">
+        <h2>Admission Types</h2>
+        <canvas id="admission-types"></canvas>
+      </article>
+      <article class="chart-card">
+        <h2>Test Results</h2>
+        <canvas id="test-results"></canvas>
+      </article>
+      <article class="chart-card chart-wide">
+        <h2>Average Billing by Medical Condition</h2>
+        <canvas id="billing-by-condition"></canvas>
+      </article>
+      <article class="chart-card">
+        <h2>Insurance Providers</h2>
+        <canvas id="insurance"></canvas>
+      </article>
+      <article class="chart-card">
+        <h2>Blood Types</h2>
+        <canvas id="blood-types"></canvas>
+      </article>
+      <article class="chart-card chart-wide">
+        <h2>Top 10 Hospitals by Patient Volume</h2>
+        <canvas id="top-hospitals"></canvas>
+      </article>
+    </section>
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

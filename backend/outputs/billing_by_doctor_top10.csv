@@ -1,0 +1,11 @@
+Doctor,admissions,billable_records,missing_billing_records,mean_billing_amount,median_billing_amount
+Michael Smith,27,27,0,29055.62,28123.61
+John Smith,22,22,0,27732.25,26836.58
+Robert Smith,21,21,0,29007.65,29592.33
+Michael Johnson,20,20,0,23040.95,18386.46
+James Smith,20,19,1,24313.35,23857.83
+Robert Johnson,19,19,0,27589.11,33828.24
+David Smith,19,19,0,24912.93,22723.55
+Michael Williams,18,18,0,17171.73,16222.06
+John Johnson,17,17,0,27457.06,21830.45
+Christopher Smith,17,17,0,19929.48,16021.23

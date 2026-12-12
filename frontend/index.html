@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Exploratory healthcare admissions, billing, and length-of-stay dashboard.">
+  <title>LIFECARE | Healthcare Analytics</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="LIFECARE overview">
+        <span class="brand-mark" aria-hidden="true">+</span>
+        <span><strong>LIFECARE🧑‍⚕️</strong><small>HEALTHCARE ANALYTICS</small></span>
+      </a>
+
+      <p class="nav-caption">WORKSPACE</p>
+      <nav class="side-nav" aria-label="Dashboard sections">
+        <a class="nav-link active" href="#overview"><span class="nav-icon">01</span>Overview</a>
+        <a class="nav-link" href="#admissions"><span class="nav-icon">02</span>Admissions</a>
+        <a class="nav-link" href="#patient-mix"><span class="nav-icon">03</span>Patient mix</a>
+        <a class="nav-link" href="#cost-stay"><span class="nav-icon">04</span>Cost &amp; stay</a>
+        <a class="nav-link" href="#insights"><span class="nav-icon">05</span>Insights</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="privacy-card">
+          <span class="privacy-dot" aria-hidden="true"></span>
+          <div><strong>Aggregate view</strong><p>No patient-level rows displayed</p></div>
+        </div>
+        <small class="sidebar-foot">Exploratory analysis · Milestone 3</small>
+      </div>
+    </aside>
+
+    <div class="main-shell">
+      <header class="topbar">
+        <button id="menu-toggle" class="icon-button menu-button" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <div class="breadcrumbs"><span>Workspace</span><span class="crumb-separator">/</span><strong>Admissions overview</strong></div>
+        <div class="topbar-actions">
+          <span id="connection-status" class="live-status" data-state="loading"><span aria-hidden="true"></span><span id="connection-label">CONNECTING</span></span>
+          <button id="theme-toggle" class="icon-button theme-button" type="button" aria-label="Switch to dark theme">◐</button>
+        </div>
+      </header>
+
+      <main id="overview" class="content">
+        <section class="page-heading">
+          <div>
+            <p class="eyebrow">HEALTHCARE OPERATIONS</p>
+            <h1>Admissions overview</h1>
+            <p id="date-range" class="subheading">Loading the verified analysis period…</p>
+          </div>
+          <div class="filter-row">
+            <label class="filter-control">
+              <span>Trend period</span>
+              <select id="year-filter" disabled>
+                <option value="all">All years</option>
+              </select>
+            </label>
+            <label class="filter-control">
+              <span>Condition focus</span>
+              <select id="condition-filter" disabled>
+                <option value="all">All conditions</option>
+              </select>
+            </label>
+          </div>
+        </section>
+
+        <div id="load-error" class="error-banner" role="alert" hidden></div>
+        <p id="load-status" class="load-status" role="status" aria-live="polite">Loading aggregate analysis…</p>
+
+        <section id="kpi-grid" class="kpi-grid" aria-label="Key performance indicators"></section>
+
+        <section id="insights" class="insight-strip" aria-labelledby="insights-title">
+          <div class="section-heading">
+            <div><p class="eyebrow">AT A GLANCE</p><h2 id="insights-title">Signals from this dataset</h2></div>
+            <span class="section-note">Descriptive only · not risk-adjusted</span>
+          </div>
+          <div id="insight-grid" class="insight-grid"></div>
+        </section>
+
+        <section id="admissions" class="dashboard-section" aria-labelledby="admissions-title">
+          <div class="section-heading">
+            <div><p class="eyebrow">VOLUME &amp; MIX</p><h2 id="admissions-title">Admissions profile</h2></div>
+            <span class="section-note">Counts represent admission records</span>
+          </div>
+          <div class="chart-grid">
+            <article class="chart-card chart-card-wide">
+              <div class="card-heading"><div><h3>Monthly admissions</h3><p>Use the trend period selector to focus the timeline.</p></div><span class="chart-tag">VOLUME</span></div>
+              <div class="chart-wrap chart-wrap-tall"><canvas id="trend-chart" role="img" aria-label="Monthly admission counts"></canvas></div>
+            </article>
+            <article class="chart-card">
+              <div class="card-heading"><div><h3>Admissions by condition</h3><p>Select a bar to focus the condition details below.</p></div><span class="chart-tag">CLINICAL MIX</span></div>
+              <div class="chart-wrap"><canvas id="condition-chart" role="img" aria-label="Admission counts by medical condition"></canvas></div>
+            </article>
+            <article class="chart-card">
+              <div class="card-heading"><div><h3>Age group distribution</h3><p>Age bands from the cleaned admissions.</p></div><span class="chart-tag">DEMOGRAPHICS</span></div>
+              <div class="chart-wrap"><canvas id="age-chart" role="img" aria-label="Admission counts by age group"></canvas></div>
+            </article>
+            <article class="chart-card">
+              <div class="card-heading"><div><h3>Recorded gender</h3><p>Near-even count across recorded categories.</p></div><span class="chart-tag">DEMOGRAPHICS</span></div>
+              <div class="chart-wrap"><canvas id="gender-chart" role="img" aria-label="Admission counts by recorded gender"></canvas></div>
+            </article>
+            <article class="chart-card">
+              <div class="card-heading"><div><h3>Recorded test results</h3><p>Category counts; not a measure of clinical outcomes.</p></div><span class="chart-tag">TESTS</span></div>
+              <div class="chart-wrap"><canvas id="test-chart" role="img" aria-label="Recorded test result counts"></canvas></div>
+            </article>
+            <article class="chart-card">
+              <div class="card-heading"><div><h3>Admission type</h3><p>Elective, urgent, and emergency records.</p></div><span class="chart-tag">ACCESS</span></div>
+              <div class="chart-wrap"><canvas id="admission-type-chart" role="img" aria-label="Admission counts by admission type"></canvas></div>
+            </article>
+          </div>
+        </section>
+
+        <section id="cost-stay" class="dashboard-section" aria-labelledby="cost-title">
+          <div class="section-heading">
+            <div><p class="eyebrow">FINANCIAL &amp; UTILIZATION</p><h2 id="cost-title">Billing &amp; length of stay</h2></div>
+            <span class="section-note">Billing currency is not specified in the source</span>
+          </div>
+          <div class="chart-grid">
+            <article class="chart-card">
+              <div class="card-heading"><div><h3>Average billed amount by condition</h3><p>Only records with a non-missing amount contribute.</p></div><span class="chart-tag">BILLING</span></div>
+              <div class="chart-wrap"><canvas id="billing-chart" role="img" aria-label="Average billed amount by medical condition"></canvas></div>
+            </article>
+            <article class="chart-card">
+              <div class="card-heading"><div><h3>Average billed amount by payer</h3><p>Unadjusted comparison; currency unspecified.</p></div><span class="chart-tag">PAYER</span></div>
+              <div class="chart-wrap"><canvas id="payer-chart" role="img" aria-label="Average billed amount by insurance provider"></canvas></div>
+            </article>
+            <article class="chart-card">
+              <div class="card-heading"><div><h3>Average stay by admission type</h3><p>Stay duration is derived from admission and discharge dates.</p></div><span class="chart-tag">UTILIZATION</span></div>
+              <div class="chart-wrap"><canvas id="stay-chart" role="img" aria-label="Average length of stay by admission type"></canvas></div>
+            </article>
+            <article class="chart-card">
+              <div class="card-heading"><div><h3>Test-result mix by condition</h3><p>Bars show counts within each condition.</p></div><span class="chart-tag">CROSS-TAB</span></div>
+              <div class="chart-wrap chart-wrap-tall"><canvas id="condition-test-chart" role="img" aria-label="Test result counts by condition"></canvas></div>
+            </article>
+          </div>
+        </section>
+
+        <section id="patient-mix" class="dashboard-section" aria-labelledby="patient-mix-title">
+          <div class="section-heading">
+            <div><p class="eyebrow">CONDITION FOCUS</p><h2 id="patient-mix-title">Explore a condition</h2></div>
+            <span class="section-note">Selection filters this detail panel and the test-result cross-tab</span>
+          </div>
+          <article class="detail-card">
+            <div class="detail-header">
+              <div><span id="detail-condition" class="detail-kicker">All conditions</span><p id="detail-description">Select a medical condition above or click its bar in the admissions chart.</p></div>
+              <div id="detail-metrics" class="detail-metrics"></div>
+            </div>
+            <div class="detail-tables">
+              <div><h3>Test-result breakdown</h3><div id="detail-tests" class="mini-list"></div></div>
+              <div><h3>Age group mix</h3><div id="detail-ages" class="mini-list"></div></div>
+              <div><h3>Gender mix</h3><div id="detail-genders" class="mini-list"></div></div>
+              <div><h3>Length of stay</h3><div id="detail-stay" class="mini-list"></div></div>
+            </div>
+          </article>
+        </section>
+
+        <section class="method-note" aria-labelledby="method-title">
+          <div class="method-icon" aria-hidden="true">i</div>
+          <div><h2 id="method-title">How to interpret this view</h2>
+            <p>These are descriptive summaries of 54,966 cleaned admission records. The dataset does not identify a currency, clinical outcomes, case mix, or payment adjustments; billing and provider comparisons are not adjusted and must not be interpreted as quality or treatment-effect measures. First and last calendar periods are partial.</p>
+          </div>
+        </section>
+        <footer class="page-footer"><span>LIFECARE · Healthcare dataset analysis</span><span>Aggregate analysis · no patient-level rows</span></footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

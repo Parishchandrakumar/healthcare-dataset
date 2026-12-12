@@ -1,0 +1,11 @@
+Hospital,admissions,billable_records,missing_billing_records,mean_billing_amount,median_billing_amount
+LLC Smith,44,44,0,23413.41,18683.64
+Ltd Smith,39,39,0,25727.32,24722.11
+Smith Ltd,37,37,0,26217.19,25046.64
+Johnson PLC,37,37,0,29229.12,30447.0
+Smith Group,36,34,2,23728.47,23332.46
+Smith PLC,36,36,0,28595.12,29553.37
+Johnson Inc,34,32,2,29279.1,31095.43
+Smith Inc,33,33,0,23401.71,21955.13
+Group Smith,32,32,0,28217.99,26185.0
+Smith LLC,32,32,0,22865.11,23242.11

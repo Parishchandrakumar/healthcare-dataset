@@ -1,0 +1,6 @@
+Insurance Provider,admissions,billable_records,missing_billing_records,mean_billing_amount,median_billing_amount
+Medicare,11039,11018,21,25678.09,25683.37
+Blue Cross,10952,10937,15,25639.27,25636.54
+Aetna,10822,10795,27,25615.26,25849.06
+Cigna,11139,11115,24,25582.23,25570.93
+UnitedHealthcare,11014,10995,19,25458.89,25273.26
